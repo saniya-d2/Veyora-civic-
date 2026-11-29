@@ -268,3 +268,61 @@ footer p {
         padding: 60px 6%;
     }
 }
+
+/* VEYORA CIVIC - CITIZEN SIGNUP */
+
+.auth-section {
+    padding: 90px 8%;
+    background: #f4f7fb;
+    display: flex;
+    justify-content: center;
+}
+
+.auth-card {
+    background: white;
+    width: 100%;
+    max-width: 480px;
+    padding: 40px;
+    border-radius: 18px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.08);
+}
+
+.auth-card h2 {
+    font-size: 30px;
+    margin: 12px 0;
+}
+
+.auth-card > p {
+    color: #64748b;
+    margin-bottom: 25px;
+}
+
+#signup-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#signup-form label {
+    font-weight: 600;
+    margin-top: 8px;
+}
+
+#signup-form input {
+    padding: 13px;
+    border: 1px solid #d5dce5;
+    border-radius: 8px;
+    font-size: 15px;
+    width: 100%;
+}
+
+#signup-form input:focus {
+    outline: 2px solid #2563eb;
+    border-color: #2563eb;
+}
+
+#signup-form button {
+    border: none;
+    cursor: pointer;
+    margin-top: 15px;
+}

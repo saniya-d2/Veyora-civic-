@@ -19,7 +19,10 @@
             <a href="#how-it-works">How it works</a>
         </nav>
 
-        <a href="#report" class="nav-button">Report an Issue</a>
+        <div class="nav-actions">
+    <a href="#login" class="nav-login">Login</a>
+    <a href="#signup" class="nav-button">Get Started</a>
+</div>
     </header>
 
     <main>
@@ -101,6 +104,67 @@
             </div>
         </section>
 
+<!-- VEYORA CIVIC - CITIZEN LOGIN -->
+
+<section class="auth-section" id="login">
+    <div class="auth-card">
+        <p class="tagline">WELCOME BACK</p>
+        <h2>Citizen Login</h2>
+        <p>Log in to track your civic complaints.</p>
+
+        <form id="login-form">
+            <label for="login-email">Email Address</label>
+            <input
+                type="email"
+                id="login-email"
+                placeholder="Enter your email"
+                required
+            >
+
+            <label for="login-password">Password</label>
+            <input
+                type="password"
+                id="login-password"
+                placeholder="Enter your password"
+                required
+            >
+
+            <button type="submit" class="primary-button">
+                Login
+            </button>
+
+            <p id="login-message"></p>
+        </form>
+    </div>
+</section>
+
+
+<section class="auth-section" id="signup">
+    <div class="auth-card">
+        <p class="tagline">JOIN VEYORA CIVIC</p>
+        <h2>Create Your Citizen Account</h2>
+        <p>Join your community and help make cities better.</p>
+
+        <form id="signup-form">
+            <label for="full-name">Full Name</label>
+            <input type="text" id="full-name" placeholder="Enter your full name" required>
+
+            <label for="signup-email">Email Address</label>
+            <input type="email" id="signup-email" placeholder="Enter your email" required>
+
+            <label for="signup-phone">Phone Number</label>
+            <input type="tel" id="signup-phone" placeholder="Enter your phone number" required>
+
+            <label for="signup-password">Password</label>
+            <input type="password" id="signup-password" placeholder="Create a password" minlength="8" required>
+
+            <button type="submit" class="primary-button">Create Account</button>
+
+            <p id="signup-message"></p>
+        </form>
+    </div>
+</section>
+
         <section class="report" id="report">
             <h2>Have you spotted a civic issue?</h2>
             <p>Your report can be the first step towards a solution.</p>
@@ -115,6 +179,8 @@
         <p>© 2026 Veyora Civic. All rights reserved.</p>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="script.js"></script>
 </body>
 </html>
+
