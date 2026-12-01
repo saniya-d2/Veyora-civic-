@@ -4,28 +4,37 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Veyora Civic  is an AI-powered civic intelligence platform that helps communities report and track public issues.">
-    <title>Veyora Civic | AI-Powered Civic Intelligence Platform</title>
+    <meta name="description" content="VEYORA CIVIC - AI-powered civic intelligence for better communities.">
+    <title>VEYORA CIVIC | Better Cities Begin With Your Voice</title>
     <link rel="stylesheet" href="style.css">
+    <!-- Leaflet Map CSS -->
+<link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+/>
 </head>
 <body>
 
-    <header class="navbar">
-        <a href="#" class="logo">VEYORA CIVIC<span>.</span></a>
+<header class="navbar">
+    <a href="#" class="logo">VEYORA CIVIC<span>.</span></a>
 
-        <nav>
-            <a href="#about">About</a>
-            <a href="#issues">Issues</a>
-            <a href="#how-it-works">How it works</a>
-        </nav>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#issues">Issues</a>
+        <a href="#how-it-works">How It Works</a>
+    </nav>
+    <div class="nav-actions" id="nav-actions">
+        <a href="#login" class="nav-login">Login</a>
+        <a href="#signup" class="nav-button">Get Started</a>
+    </div>
+</header>
 
-        <div class="nav-actions">
-    <a href="#login" class="nav-login">Login</a>
-    <a href="#signup" class="nav-button">Get Started</a>
-</div>
-    </header>
+<main>
 
-    <main>
+    <!-- HOMEPAGE -->
+
+    <div id="home-page">
+
         <section class="hero">
             <div class="hero-content">
                 <p class="tagline">AI-POWERED CIVIC INTELLIGENCE</p>
@@ -39,11 +48,11 @@
                 </p>
 
                 <div class="hero-buttons">
-                    <a href="#report" class="primary-button">
-                        Report a Problem →
+                    <a href="#signup" class="primary-button">
+                        Join Your Community →
                     </a>
                     <a href="#about" class="secondary-button">
-                        Explore Veyora Civic
+                        Explore Veyora
                     </a>
                 </div>
 
@@ -54,27 +63,25 @@
 
             <div class="hero-visual">
                 <div class="visual-card">
-                    <div class="visual-top">
-                        <span>COMMUNITY OVERVIEW</span>
-                        <span class="live-dot">● LIVE DEMO</span>
-                    </div>
+                    <p class="visual-label">COMMUNITY OVERVIEW</p>
+                    <span class="live-dot">● CIVIC INTELLIGENCE</span>
 
                     <h2>Civic Pulse</h2>
-                    <p>Public issue monitoring</p>
+                    <p>Making every civic issue visible.</p>
 
                     <div class="stat-grid">
                         <div class="stat">
-                            <h3>0</h3>
-                            <p>Reports</p>
+                            <h3>AI</h3>
+                            <p>Smart Analysis</p>
                         </div>
                         <div class="stat">
-                            <h3>0</h3>
-                            <p>Resolved</p>
+                            <h3>24/7</h3>
+                            <p>Issue Tracking</p>
                         </div>
                     </div>
 
                     <div class="visual-bottom">
-                        <span>Powered by Veyora Civic AI</span>
+                        <span>Powered by VEYORA CIVIC</span>
                         <span>✦</span>
                     </div>
                 </div>
@@ -82,12 +89,12 @@
         </section>
 
         <section class="about" id="about">
-            <p class="tagline">WHY VEYORA Civic?</p>
+            <p class="tagline">ABOUT VEYORA</p>
             <h2>Small issues deserve big attention.</h2>
             <p>
-                Veyora Civic connects citizens with civic issue reporting
-                and transparent complaint tracking, making public
-                problems easier to identify and monitor.
+                VEYORA CIVIC is an AI-powered civic technology platform
+                designed to connect citizens with civic issue reporting
+                and transparent complaint tracking.
             </p>
         </section>
 
@@ -96,90 +103,344 @@
             <h2>One platform. Multiple civic challenges.</h2>
 
             <div class="issue-grid">
-                <div class="issue-card">🛣️ <h3>Damaged Roads</h3></div>
-                <div class="issue-card">🗑️ <h3>Waste Management</h3></div>
-                <div class="issue-card">💡 <h3>Streetlights</h3></div>
-                <div class="issue-card">💧 <h3>Water Leakage</h3></div>
-                <div class="issue-card">⚠️ <h3>Public Safety</h3></div>
+                <div class="issue-card">🛣️
+                    <h3>Damaged Roads</h3>
+                </div>
+                <div class="issue-card">🗑️
+                    <h3>Waste Management</h3>
+                </div>
+                <div class="issue-card">💡
+                    <h3>Streetlights</h3>
+                </div>
+                <div class="issue-card">💧
+                    <h3>Water Leakage</h3>
+                </div>
+                <div class="issue-card">⚠️
+                    <h3>Public Safety</h3>
+                </div>
             </div>
         </section>
 
-<!-- VEYORA CIVIC - CITIZEN LOGIN -->
+        <section class="how-it-works" id="how-it-works">
+            <p class="tagline">HOW IT WORKS</p>
+            <h2>From reporting to resolution.</h2>
 
-<section class="auth-section" id="login">
-    <div class="auth-card">
-        <p class="tagline">WELCOME BACK</p>
-        <h2>Citizen Login</h2>
-        <p>Log in to track your civic complaints.</p>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <span>01</span>
+                    <h3>Report an Issue</h3>
+                    <p>Submit a civic complaint with its location and photo evidence.</p>
+                </div>
 
-        <form id="login-form">
-            <label for="login-email">Email Address</label>
-            <input
-                type="email"
-                id="login-email"
-                placeholder="Enter your email"
-                required
-            >
+                <div class="step-card">
+                    <span>02</span>
+                    <h3>AI-Powered Analysis</h3>
+                    <p>AI can help analyze and categorize reported civic problems.</p>
+                </div>
 
-            <label for="login-password">Password</label>
-            <input
-                type="password"
-                id="login-password"
-                placeholder="Enter your password"
-                required
-            >
-
-            <button type="submit" class="primary-button">
-                Login
-            </button>
-
-            <p id="login-message"></p>
-        </form>
-    </div>
-</section>
-
-
-<section class="auth-section" id="signup">
-    <div class="auth-card">
-        <p class="tagline">JOIN VEYORA CIVIC</p>
-        <h2>Create Your Citizen Account</h2>
-        <p>Join your community and help make cities better.</p>
-
-        <form id="signup-form">
-            <label for="full-name">Full Name</label>
-            <input type="text" id="full-name" placeholder="Enter your full name" required>
-
-            <label for="signup-email">Email Address</label>
-            <input type="email" id="signup-email" placeholder="Enter your email" required>
-
-            <label for="signup-phone">Phone Number</label>
-            <input type="tel" id="signup-phone" placeholder="Enter your phone number" required>
-
-            <label for="signup-password">Password</label>
-            <input type="password" id="signup-password" placeholder="Create a password" minlength="8" required>
-
-            <button type="submit" class="primary-button">Create Account</button>
-
-            <p id="signup-message"></p>
-        </form>
-    </div>
-</section>
-
-        <section class="report" id="report">
-            <h2>Have you spotted a civic issue?</h2>
-            <p>Your report can be the first step towards a solution.</p>
-            <a href="#report" class="primary-button">Reporting portal coming next →</a>
+                <div class="step-card">
+                    <span>03</span>
+                    <h3>Track Progress</h3>
+                    <p>Follow your complaint status through your citizen dashboard.</p>
+                </div>
+            </div>
         </section>
 
-    </main>
+        <section class="report">
+            <h2>Your city deserves better.</h2>
+            <p>Be a part of the change. Make your voice count.</p>
+            <a href="#signup" class="primary-button">Get Started →</a>
+        </section>
 
-    <footer>
-        <a href="#" class="logo">VEYORA CIVIC<span>.</span></a>
-        <p>Building better communities through technology.</p>
-        <p>© 2026 Veyora Civic. All rights reserved.</p>
-    </footer>
+    </div>
 
-    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <!-- LOGIN -->
+
+    <section class="auth-section" id="login">
+        <div class="auth-card">
+            <p class="tagline">WELCOME BACK</p>
+            <h2>Citizen Login</h2>
+            <p>Log in to access your VEYORA dashboard.</p>
+
+            <form id="login-form">
+                <label for="login-email">Email Address</label>
+                <input type="email" id="login-email"
+                    placeholder="Enter your email" required>
+
+                <label for="login-password">Password</label>
+                <input type="password" id="login-password"
+                    placeholder="Enter your password" required>
+                    <p class="auth-switch">
+    <a href="#" id="forgot-password-link">
+        Forgot Password?
+    </a>
+</p>
+
+                <button type="submit" class="primary-button">
+                    Login
+                </button>
+
+                <p id="login-message"></p>
+            </form>
+
+            <p class="auth-switch">
+                New to VEYORA?
+                <a href="#signup">Create an account</a>
+            </p>
+        </div>
+    </section>
+
+    <!-- SIGNUP -->
+
+    <section class="auth-section" id="signup">
+        <div class="auth-card">
+            <p class="tagline">JOIN VEYORA CIVIC</p>
+            <h2>Create Your Citizen Account</h2>
+            <p>Join your community and help make cities better.</p>
+
+            <form id="signup-form">
+                <label for="full-name">Full Name</label>
+                <input type="text" id="full-name"
+                    placeholder="Enter your full name" required>
+
+                <label for="signup-email">Email Address</label>
+                <input type="email" id="signup-email"
+                    placeholder="Enter your email" required>
+
+                <label for="signup-phone">Phone Number</label>
+                <input type="tel" id="signup-phone"
+                    placeholder="Enter your phone number" required>
+
+                <label for="signup-password">Password</label>
+                <input type="password" id="signup-password"
+                    placeholder="Create a password" minlength="8" required>
+
+                <button type="submit" class="primary-button">
+                    Create Account
+                </button>
+
+                <p id="signup-message"></p>
+            </form>
+
+            <p class="auth-switch">
+                Already registered?
+                <a href="#login">Login</a>
+            </p>
+        </div>
+    </section>
+
+<!-- RESET PASSWORD -->
+<section class="auth-section" id="reset-password"
+         style="display: none;">
+    <div class="auth-card">
+        <p class="tagline">ACCOUNT RECOVERY</p>
+        <h2>Create a New Password</h2>
+        <p>Enter your new password below.</p>
+
+        <form id="reset-password-form">
+            <label for="new-password">New Password</label>
+            <input type="password" id="new-password"
+                   placeholder="Enter new password"
+                   minlength="8" required>
+
+            <label for="confirm-password">Confirm Password</label>
+            <input type="password" id="confirm-password"
+                   placeholder="Confirm new password"
+                   minlength="8" required>
+
+            <button type="submit" class="primary-button">
+                Update Password
+            </button>
+
+            <p id="reset-password-message"></p>
+        </form>
+    </div>
+</section>
+<!-- END RESET PASSWORD -->
+
+
+    <!-- CITIZEN DASHBOARD -->
+
+    <section class="dashboard-section" id="dashboard" style="display: none;">
+
+        <div class="dashboard-heading">
+            <p class="tagline">YOUR VEYORA SPACE</p>
+            <h2>Citizen Dashboard</h2>
+            <p>Welcome back, <span id="citizen-name">Citizen</span>!</p>
+            <p>Email: <span id="citizen-email"></span></p>
+            <button type="button" id="citizen-logout" class="logout-btn">
+    Logout
+</button>
+        </div>
+
+        <div class="dashboard-content">
+
+            <!-- REPORT FORM -->
+
+            <div class="complaint-form-container">
+                <p class="tagline">MAKE A DIFFERENCE</p>
+                <h3>Report a Civic Issue</h3>
+                <p>Tell us about a problem in your neighbourhood.</p>
+
+                <form id="complaint-form">
+
+                    <label for="complaint-category">Issue Category</label>
+                    <select id="complaint-category" required>
+                        <option value="">Select an issue</option>
+                        <option value="Damaged Road">Damaged Road / Pothole</option>
+                        <option value="Garbage">Garbage Overflow</option>
+                        <option value="Streetlight">Broken Streetlight</option>
+                        <option value="Water Leakage">Water Leakage</option>
+                        <option value="Public Safety">Unsafe Public Space</option>
+                        <option value="Other">Other</option>
+                    </select>
+
+                    <label for="complaint-description">Describe the Issue</label>
+                    <textarea id="complaint-description"
+                        placeholder="Explain the problem..."
+                        rows="4" required></textarea>
+
+                    <label for="complaint-location">Location</label>
+                    <input type="text" id="complaint-location"
+                        placeholder="Enter area, street or landmark" required>
+<!-- INTERACTIVE LOCATION MAP -->
+
+<div class="location-map-section">
+
+    <h4>Pinpoint the Issue Location</h4>
+
+    <p>
+        Search or click on the map to select exactly where
+        the civic problem exists.
+    </p>
+
+    <button type="button" id="use-current-location">
+        📍 Use My Current Location
+    </button>
+
+    <div id="issue-map"
+         style="height: 350px; width: 100%; margin-top: 15px; border-radius: 12px;">
+    </div>
+
+    <p id="map-message">
+        Click anywhere on the map to place your location marker.
+    </p>
+
+    <!-- Coordinates saved with the complaint -->
+
+    <input type="hidden" id="complaint-latitude">
+
+    <input type="hidden" id="complaint-longitude">
+
+</div>
+
+                    <label for="complaint-photo">Upload Photo Evidence</label>
+                    <input type="file" id="complaint-photo" accept="image/*">
+
+                    <div id="photo-preview"></div>
+
+                    <button type="submit" class="primary-button">
+                        Submit Complaint
+                    </button>
+
+                    <p id="complaint-message"></p>
+                </form>
+            </div>
+
+            <!-- MY COMPLAINTS -->
+
+            <div class="my-complaints">
+
+<!-- VEYORA NOTIFICATIONS -->
+<div class="notifications-section">
+    <p class="tagline">STAY UPDATED</p>
+
+    <div class="notification-heading">
+        <h3>Notifications</h3>
+        <span id="unread-count">0 New</span>
+    </div>
+
+    <p>Stay informed about updates to your civic complaints.</p>
+
+    <div id="notifications-list">
+        <p>You don't have any notifications yet.</p>
+    </div>
+</div>
+<!-- END VEYORA NOTIFICATIONS -->
+
+                <p class="tagline">YOUR ACTIVITY</p>
+                <h3>My Complaints</h3>
+                <p>Track the progress of your reported civic issues.</p>
+
+                <div id="complaints-list">
+                    <p>Your submitted complaints will appear here.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <!-- VEYORA ADMIN DASHBOARD -->
+<section id="admin-dashboard" style="display: none;">
+
+    <div class="admin-header">
+    <h1>Admin Dashboard</h1>
+    <p>Manage and monitor citizen complaints across the city.</p>
+
+    <button type="button" id="admin-logout" class="logout-btn">
+        Logout
+    </button>
+</div>
+
+    <div class="admin-stats">
+
+        <div class="stat-card">
+            <h3>Total Complaints</h3>
+            <p id="admin-total">0</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Pending</h3>
+            <p id="admin-pending">0</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>In Progress</h3>
+            <p id="admin-progress">0</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Resolved</h3>
+            <p id="admin-resolved">0</p>
+        </div>
+
+    </div>
+
+    <div class="admin-complaints">
+        <h2>All Citizen Complaints</h2>
+
+        <div id="admin-complaints-list">
+            <p>Loading complaints...</p>
+        </div>
+    </div>
+
+</section>
+<!-- END ADMIN DASHBOARD -->
+
+</main>
+
+<footer>
+    <a href="#" class="logo">VEYORA CIVIC<span>.</span></a>
+    <p>Building better communities through technology.</p>
+    <p>© 2026 VEYORA CIVIC. All rights reserved.</p>
+</footer>
+
+<!-- Supabase -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<!-- Leaflet Map Library -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<!-- Veyora JavaScript -->
 <script src="script.js"></script>
 </body>
 </html>

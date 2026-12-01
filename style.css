@@ -1,4 +1,8 @@
 
+/* =====================================
+   VEYORA CIVIC - GLOBAL DESIGN
+===================================== */
+
 * {
     margin: 0;
     padding: 0;
@@ -10,30 +14,51 @@ html {
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background: #f8fafc;
-    color: #142438;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f7f9fd;
+    color: #14213d;
+    line-height: 1.6;
 }
 
+:root {
+    --navy: #101d38;
+    --blue: #2563eb;
+    --blue-dark: #1747b8;
+    --ice: #edf3ff;
+    --muted: #64748b;
+    --white: #ffffff;
+    --border: #e2e8f0;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* NAVIGATION */
+
 .navbar {
-    height: 82px;
+    min-height: 82px;
     padding: 0 8%;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    background: white;
+    gap: 25px;
+    background: #ffffff;
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 100;
 }
 
 .logo {
-    font-size: 27px;
-    font-weight: 800;
+    font-size: 25px;
+    font-weight: 850;
     letter-spacing: 2px;
-    color: #142438;
-    text-decoration: none;
+    color: var(--navy);
 }
 
 .logo span {
-    color: #16a69a;
+    color: var(--blue);
 }
 
 nav {
@@ -41,55 +66,85 @@ nav {
     gap: 32px;
 }
 
-nav a {
-    text-decoration: none;
+nav a,
+.nav-login {
     color: #526174;
     font-size: 14px;
+    font-weight: 600;
+    transition: 0.2s;
 }
 
-.nav-button, .primary-button {
-    background: #087f78;
-    color: white;
-    padding: 14px 22px;
-    border-radius: 7px;
-    text-decoration: none;
-    font-size: 14px;
-    display: inline-block;
+nav a:hover,
+.nav-login:hover {
+    color: var(--blue);
 }
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.nav-button,
+.primary-button {
+    background: var(--blue);
+    color: white;
+    padding: 13px 23px;
+    border-radius: 8px;
+    display: inline-block;
+    border: none;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.nav-button:hover,
+.primary-button:hover {
+    background: var(--blue-dark);
+    transform: translateY(-2px);
+}
+
+/* HOMEPAGE HERO */
 
 .hero {
-    min-height: 570px;
-    padding: 80px 8%;
+    min-height: 590px;
+    padding: 90px 8%;
     display: grid;
     grid-template-columns: 1.1fr 0.9fr;
     align-items: center;
-    gap: 50px;
-    background: #edf5f5;
+    gap: 60px;
+    background:
+        radial-gradient(circle at 85% 20%, #dce8ff 0, transparent 35%),
+        linear-gradient(120deg, #f7f9fd, #edf3ff);
 }
 
 .tagline {
-    color: #087f78;
-    font-weight: bold;
-    font-size: 12px;
+    color: var(--blue);
+    font-size: 11px;
+    font-weight: 800;
     letter-spacing: 2px;
-    margin-bottom: 22px;
+    margin-bottom: 18px;
 }
 
 .hero h1 {
-    font-size: clamp(42px, 5vw, 64px);
+    color: var(--navy);
+    font-size: clamp(42px, 5vw, 66px);
     line-height: 1.12;
     max-width: 650px;
+    letter-spacing: -2px;
 }
 
 .hero h1 span {
-    color: #087f78;
+    color: var(--blue);
 }
 
 .hero-description {
-    margin: 24px 0;
-    max-width: 500px;
-    line-height: 1.8;
-    color: #627184;
+    margin: 25px 0;
+    max-width: 510px;
+    color: var(--muted);
+    line-height: 1.9;
+    font-size: 16px;
 }
 
 .hero-buttons {
@@ -100,18 +155,27 @@ nav a {
 }
 
 .secondary-button {
-    color: #142438;
+    color: var(--navy);
     border: 1px solid #cbd5e1;
-    padding: 13px 20px;
-    border-radius: 7px;
-    text-decoration: none;
+    padding: 12px 21px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 650;
+    transition: 0.2s;
+}
+
+.secondary-button:hover {
+    border-color: var(--blue);
+    color: var(--blue);
 }
 
 .trust-text {
     margin-top: 30px;
-    color: #718096;
+    color: #8491a5;
     font-size: 13px;
 }
+
+/* HERO OVERVIEW CARD */
 
 .hero-visual {
     display: flex;
@@ -120,80 +184,103 @@ nav a {
 
 .visual-card {
     width: 100%;
-    max-width: 390px;
+    max-width: 410px;
     background: white;
-    border-radius: 18px;
-    padding: 30px;
-    box-shadow: 0 20px 60px rgba(20, 36, 56, 0.10);
+    border: 1px solid #e5eaf4;
+    border-radius: 20px;
+    padding: 32px;
+    box-shadow: 0 25px 70px rgba(16, 29, 56, 0.12);
 }
 
-.visual-top, .visual-bottom {
-    display: flex;
-    justify-content: space-between;
+.visual-label {
+    display: inline-block;
+    color: var(--muted);
     font-size: 10px;
-    color: #718096;
-    font-weight: bold;
+    font-weight: 800;
+    letter-spacing: 1px;
 }
 
 .live-dot {
-    color: #087f78;
+    display: block;
+    color: var(--blue);
+    font-size: 10px;
+    font-weight: 800;
+    margin-top: 10px;
 }
 
 .visual-card h2 {
-    margin-top: 35px;
-    font-size: 27px;
+    margin-top: 28px;
+    font-size: 29px;
+    color: var(--navy);
 }
 
-.visual-card > p {
-    color: #718096;
-    margin-top: 8px;
+.visual-card > p:not(.visual-label) {
+    color: var(--muted);
+    margin-top: 7px;
 }
 
 .stat-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 15px;
-    margin: 35px 0;
+    margin: 30px 0;
 }
 
 .stat {
-    background: #edf5f5;
+    background: var(--ice);
     padding: 23px;
-    border-radius: 10px;
+    border-radius: 12px;
 }
 
 .stat h3 {
-    font-size: 30px;
-    color: #087f78;
+    font-size: 28px;
+    color: var(--blue);
 }
 
 .stat p {
     font-size: 12px;
-    color: #718096;
+    color: var(--muted);
     margin-top: 5px;
 }
 
 .visual-bottom {
     padding-top: 20px;
-    border-top: 1px solid #e2e8f0;
+    border-top: 1px solid var(--border);
+    display: flex;
+    justify-content: space-between;
+    color: var(--muted);
+    font-size: 11px;
+    font-weight: 700;
 }
 
-.about, .issues, .report {
+/* GENERAL HOMEPAGE SECTIONS */
+
+.about,
+.issues,
+.how-it-works,
+.report {
     padding: 85px 8%;
     text-align: center;
 }
 
-.about h2, .issues h2, .report h2 {
-    font-size: 34px;
-    margin-bottom: 20px;
+.about h2,
+.issues h2,
+.how-it-works h2,
+.report h2 {
+    color: var(--navy);
+    font-size: clamp(27px, 3vw, 36px);
+    margin-bottom: 18px;
 }
 
-.about > p:last-child, .report p {
-    color: #718096;
-    line-height: 1.8;
-    max-width: 650px;
+.about > p:last-child,
+.report p {
+    color: var(--muted);
+    line-height: 1.9;
+    max-width: 680px;
     margin: 0 auto;
 }
+
+/* ISSUE CARDS */
 
 .issue-grid {
     display: grid;
@@ -205,28 +292,281 @@ nav a {
 .issue-card {
     padding: 35px 15px;
     background: white;
-    border: 1px solid #e2e8f0;
-    border-radius: 12px;
-    font-size: 32px;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    font-size: 34px;
+    transition: 0.25s;
+}
+
+.issue-card:hover,
+.step-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(16, 29, 56, 0.08);
 }
 
 .issue-card h3 {
-    margin-top: 15px;
-    font-size: 17px;
+    margin-top: 14px;
+    font-size: 16px;
+    color: var(--navy);
 }
 
+/* HOW IT WORKS */
+
+.how-it-works {
+    background: var(--ice);
+}
+
+.steps-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 40px;
+    text-align: left;
+}
+
+.step-card {
+    padding: 30px;
+    border-radius: 15px;
+    background: white;
+    border: 1px solid #dfe8fb;
+    transition: 0.25s;
+}
+
+.step-card span {
+    display: inline-block;
+    color: var(--blue);
+    font-weight: 850;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.step-card h3 {
+    color: var(--navy);
+    margin-bottom: 10px;
+}
+
+.step-card p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* FINAL CALL TO ACTION */
+
 .report {
-    background: #eaf3f2;
+    background: var(--navy);
+    color: white;
+}
+
+.report h2 {
+    color: white;
 }
 
 .report p {
     margin-bottom: 25px;
+    color: #cbd5e1;
 }
 
-footer {
-    padding: 35px 8%;
+/* LOGIN AND SIGNUP */
+
+.auth-section {
+    min-height: 75vh;
+    padding: 75px 8%;
+    background:
+        radial-gradient(circle at 15% 20%, #dce8ff 0, transparent 35%),
+        #f5f7fc;
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 470px;
+    padding: 42px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    box-shadow: 0 20px 60px rgba(16, 29, 56, 0.09);
+}
+
+.auth-card h2 {
+    color: var(--navy);
+    font-size: 29px;
+    margin: 8px 0;
+}
+
+.auth-card > p {
+    color: var(--muted);
+    margin-bottom: 23px;
+}
+
+#login-form,
+#signup-form,
+#complaint-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#login-form label,
+#signup-form label,
+#complaint-form label {
+    font-weight: 700;
+    color: var(--navy);
+    font-size: 13px;
+    margin-top: 7px;
+}
+
+#login-form input,
+#signup-form input,
+#complaint-form input,
+#complaint-form select,
+#complaint-form textarea {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid #d7deea;
+    border-radius: 8px;
+    background: #ffffff;
+    font-family: inherit;
+    font-size: 14px;
+    color: var(--navy);
+    outline: none;
+    transition: 0.2s;
+}
+
+#complaint-form textarea {
+    resize: vertical;
+    min-height: 110px;
+}
+
+#login-form input:focus,
+#signup-form input:focus,
+#complaint-form input:focus,
+#complaint-form select:focus,
+#complaint-form textarea:focus {
+    border-color: var(--blue);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.10);
+}
+
+#login-form button,
+#signup-form button,
+#complaint-form button {
+    margin-top: 15px;
+    width: 100%;
+}
+
+#login-message,
+#signup-message,
+#complaint-message {
+    color: var(--blue);
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+.auth-switch {
+    margin-top: 22px;
+    font-size: 13px;
     text-align: center;
-    background: #142438;
+}
+
+.auth-switch a {
+    color: var(--blue);
+    font-weight: 700;
+}
+
+/* CITIZEN DASHBOARD */
+
+.dashboard-section {
+    min-height: 80vh;
+    padding: 65px 8%;
+    background: #f5f7fc;
+}
+
+.dashboard-heading {
+    margin-bottom: 35px;
+}
+
+.dashboard-heading h2 {
+    color: var(--navy);
+    font-size: 34px;
+    margin-bottom: 10px;
+}
+
+.dashboard-heading p {
+    color: var(--muted);
+}
+
+.dashboard-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+    gap: 25px;
+}
+
+.complaint-form-container,
+.my-complaints {
+    background: white;
+    padding: 30px;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(16, 29, 56, 0.05);
+}
+
+.complaint-form-container h3,
+.my-complaints h3 {
+    font-size: 22px;
+    color: var(--navy);
+    margin-bottom: 8px;
+}
+
+.complaint-form-container > p:not(.tagline),
+.my-complaints > p:not(.tagline) {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 22px;
+}
+
+/* PHOTO PREVIEW */
+
+#photo-preview img {
+    display: block;
+    max-width: 100%;
+    width: 200px;
+    max-height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-top: 12px;
+}
+
+/* COMPLAINT CARDS */
+
+#complaints-list > div {
+    padding: 18px;
+    margin-top: 15px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: #fbfcff;
+    overflow-wrap: anywhere;
+}
+
+#complaints-list h4 {
+    color: var(--navy);
+    margin-bottom: 10px;
+}
+
+#complaints-list p {
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 6px;
+}
+
+/* FOOTER */
+
+footer {
+    padding: 40px 8%;
+    text-align: center;
+    background: #0b152b;
     color: white;
 }
 
@@ -236,14 +576,29 @@ footer .logo {
 
 footer p {
     margin-top: 12px;
-    color: #cbd5e1;
+    color: #b9c5d8;
     font-size: 13px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+    .navbar {
+        padding: 18px 5%;
+    }
+
+    .hero {
+        padding: 70px 6%;
+        gap: 35px;
+    }
+
+    .dashboard-content {
+        grid-template-columns: 1fr;
+    }
 }
 
 @media (max-width: 750px) {
     .navbar {
-        padding: 20px 5%;
-        height: auto;
         flex-wrap: wrap;
         gap: 18px;
     }
@@ -255,74 +610,132 @@ footer p {
         gap: 10px;
     }
 
+    .nav-actions {
+        gap: 12px;
+    }
+
     .hero {
         grid-template-columns: 1fr;
         padding: 60px 6%;
     }
 
-    .issue-grid {
+    .issue-grid,
+    .steps-grid {
         grid-template-columns: 1fr 1fr;
     }
 
-    .about, .issues, .report {
+    .about,
+    .issues,
+    .how-it-works,
+    .report {
         padding: 60px 6%;
+    }
+
+    .auth-section,
+    .dashboard-section {
+        padding: 45px 5%;
+    }
+
+    .auth-card {
+        padding: 28px;
     }
 }
 
-/* VEYORA CIVIC - CITIZEN SIGNUP */
+@media (max-width: 480px) {
+    .logo {
+        font-size: 21px;
+    }
 
-.auth-section {
-    padding: 90px 8%;
-    background: #f4f7fb;
+    .nav-button {
+        padding: 10px 13px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .issue-grid,
+    .steps-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .visual-card {
+        padding: 24px;
+    }
+
+    .complaint-form-container,
+    .my-complaints {
+        padding: 22px;
+    }
+}
+
+/* VEYORA NOTIFICATIONS */
+
+.notifications-section {
+    background: #ffffff;
+    padding: 25px;
+    margin: 25px 0;
+    border-radius: 16px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 15px rgba(20, 36, 56, 0.05);
+}
+
+.notification-heading {
     display: flex;
-    justify-content: center;
-}
-
-.auth-card {
-    background: white;
-    width: 100%;
-    max-width: 480px;
-    padding: 40px;
-    border-radius: 18px;
-    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.08);
-}
-
-.auth-card h2 {
-    font-size: 30px;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
     margin: 12px 0;
 }
 
-.auth-card > p {
-    color: #64748b;
-    margin-bottom: 25px;
+.notification-heading h3 {
+    font-size: 22px;
+    color: #142438;
 }
 
-#signup-form {
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-}
-
-#signup-form label {
+#unread-count {
+    background: #eaf2ff;
+    color: #2563eb;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 13px;
     font-weight: 600;
-    margin-top: 8px;
 }
 
-#signup-form input {
-    padding: 13px;
-    border: 1px solid #d5dce5;
-    border-radius: 8px;
-    font-size: 15px;
-    width: 100%;
+#notifications-list {
+    margin-top: 20px;
 }
 
-#signup-form input:focus {
-    outline: 2px solid #2563eb;
-    border-color: #2563eb;
+#notifications-list p {
+    color: #64748b;
+    line-height: 1.6;
 }
 
-#signup-form button {
-    border: none;
-    cursor: pointer;
-    margin-top: 15px;
+/* END VEYORA NOTIFICATIONS */
+
+/* VEYORA NOTIFICATION CARDS */
+
+.notification-item {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 12px;
+    transition: background 0.2s ease;
 }
+
+.notification-item:hover {
+    background: #eff6ff;
+}
+
+.notification-item p {
+    color: #142438;
+    margin-bottom: 8px;
+}
+
+.notification-item small {
+    color: #64748b;
+    font-size: 12px;
+}
+
+/* END NOTIFICATION CARDS */
